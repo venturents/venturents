@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.venturents.com"
+        }
+      ],
+      "destination": "https://venturents.com/$1",
+      "permanent": true
+    }
+  ]
+}
